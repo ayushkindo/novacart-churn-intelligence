@@ -1,0 +1,112 @@
+{
+  "project": "NovaCart",
+  "stage": "raw",
+  "created_at": "2026-11-28T13:30:52",
+  "package_version": "1.0.0",
+  "git_commit": "unknown",
+  "python": "3.12.16",
+  "params": {
+    "seed": 42,
+    "cutoff": "2025-03-31"
+  },
+  "datasets": {
+    "_ground_truth": {
+      "name": "_ground_truth",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\_ground_truth.csv",
+      "bytes": 117600,
+      "hash": "fa31a12aeb33f8b1324149955941d1ba01dc8d8b399cad4bf1ca511bcc1c6f42",
+      "source": "file",
+      "column_names": [
+        "customer_id",
+        "churned"
+      ]
+    },
+    "customers": {
+      "name": "customers",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\customers.csv",
+      "bytes": 1424426,
+      "hash": "26a79e5ff106650eb3a44dcd125f2ba218053ef23440759480a191af59c42543",
+      "source": "file",
+      "column_names": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "signup_date",
+        "city",
+        "region",
+        "age",
+        "acquisition_channel",
+        "loyalty_tier",
+        "marketing_opt_in",
+        "last_contact_outcome",
+        "account_status",
+        "cancellation_reason"
+      ]
+    },
+    "orders": {
+      "name": "orders",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\orders.csv",
+      "bytes": 8212950,
+      "hash": "14df3b06e3d7a3de4fe6bab812a89073d358f3a6a66ef8d554acf53d4cabf036",
+      "source": "file",
+      "column_names": [
+        "order_id",
+        "order_ts",
+        "customer_id",
+        "product_id",
+        "category",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "gross_amount",
+        "shipping_days",
+        "delivery_status",
+        "returned",
+        "payment_method",
+        "device"
+      ]
+    },
+    "products": {
+      "name": "products",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\products.csv",
+      "bytes": 8532,
+      "hash": "ca628ebc30b00a00fbe3492bce7b1fa36245753047e705a5c882c83f4cb8a9d4",
+      "source": "file",
+      "column_names": [
+        "product_id",
+        "product_name",
+        "category",
+        "unit_price",
+        "unit_cost",
+        "supplier",
+        "weight_kg"
+      ]
+    },
+    "support_tickets": {
+      "name": "support_tickets",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\support_tickets.csv",
+      "bytes": 892583,
+      "hash": "7bb63d0b7769e8a8915cf41b0e6c6b4840d5b81a100be4fff336b4b45f7bb6a4",
+      "source": "file",
+      "column_names": [
+        "ticket_id",
+        "customer_id",
+        "created_at",
+        "channel",
+        "issue_type",
+        "priority",
+        "resolution_hours",
+        "sentiment_score",
+        "notes"
+      ]
+    },
+    "web_sessions": {
+      "name": "web_sessions",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\data\\raw\\web_sessions.json",
+      "bytes": 8973328,
+      "hash": "ad1a04bb3f91d59d5b3e9f1061d55d36b8d9a9c17a5ab2ecd88dc9d184efeb94",
+      "source": "file"
+    }
+  }
+}

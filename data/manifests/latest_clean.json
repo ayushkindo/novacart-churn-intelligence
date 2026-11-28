@@ -1,0 +1,157 @@
+{
+  "project": "NovaCart",
+  "stage": "clean",
+  "created_at": "2026-11-28T13:30:53",
+  "package_version": "1.0.0",
+  "git_commit": "unknown",
+  "python": "3.12.16",
+  "params": {
+    "rows_removed": 5049
+  },
+  "datasets": {
+    "customers_clean": {
+      "name": "customers_clean",
+      "rows": 12000,
+      "columns": 16,
+      "hash": "1cc04d3b6b73798d0d2954acd25eeb5e70c757e8746fe51c9613d003527a690a",
+      "column_names": [
+        "customer_id",
+        "first_name",
+        "last_name",
+        "email",
+        "signup_date",
+        "city",
+        "region",
+        "age",
+        "acquisition_channel",
+        "loyalty_tier",
+        "marketing_opt_in",
+        "last_contact_outcome",
+        "account_status",
+        "cancellation_reason",
+        "email_domain",
+        "is_duplicate_id"
+      ],
+      "dtypes": {
+        "customer_id": "string",
+        "first_name": "string",
+        "last_name": "string",
+        "email": "string",
+        "signup_date": "datetime64[ns]",
+        "city": "string",
+        "region": "string",
+        "age": "float64",
+        "acquisition_channel": "string",
+        "loyalty_tier": "string",
+        "marketing_opt_in": "bool",
+        "last_contact_outcome": "string",
+        "account_status": "string",
+        "cancellation_reason": "string",
+        "email_domain": "object",
+        "is_duplicate_id": "bool"
+      },
+      "missing_cells": 12126,
+      "source": "in-memory"
+    },
+    "orders_clean": {
+      "name": "orders_clean",
+      "rows": 75423,
+      "columns": 15,
+      "hash": "052743f3e78c3708653064c35f0c5ac6b76f8e590492fd202af737d32a3a0cf4",
+      "column_names": [
+        "order_id",
+        "order_ts",
+        "customer_id",
+        "product_id",
+        "category",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "gross_amount",
+        "shipping_days",
+        "delivery_status",
+        "returned",
+        "payment_method",
+        "device",
+        "is_refund"
+      ],
+      "dtypes": {
+        "order_id": "object",
+        "order_ts": "datetime64[ns]",
+        "customer_id": "string",
+        "product_id": "object",
+        "category": "object",
+        "quantity": "int64",
+        "unit_price": "float64",
+        "discount_pct": "int64",
+        "gross_amount": "float64",
+        "shipping_days": "float64",
+        "delivery_status": "string",
+        "returned": "int64",
+        "payment_method": "string",
+        "device": "string",
+        "is_refund": "int64"
+      },
+      "missing_cells": 0,
+      "source": "in-memory"
+    },
+    "support_tickets_clean": {
+      "name": "support_tickets_clean",
+      "rows": 6974,
+      "columns": 10,
+      "hash": "acca6c63e786b4dbf02d7cc040259c3edda0d691c94b62cec49f36ad88a59ed8",
+      "column_names": [
+        "ticket_id",
+        "customer_id",
+        "created_at",
+        "channel",
+        "issue_type",
+        "priority",
+        "resolution_hours",
+        "sentiment_score",
+        "notes",
+        "has_notes"
+      ],
+      "dtypes": {
+        "ticket_id": "object",
+        "customer_id": "string",
+        "created_at": "datetime64[ns]",
+        "channel": "string",
+        "issue_type": "string",
+        "priority": "string",
+        "resolution_hours": "float64",
+        "sentiment_score": "float64",
+        "notes": "string",
+        "has_notes": "boolean"
+      },
+      "missing_cells": 0,
+      "source": "in-memory"
+    },
+    "products_clean": {
+      "name": "products_clean",
+      "rows": 120,
+      "columns": 7,
+      "hash": "ed47d3c5eb77e8c5dcba392001b766b800b31bd38eb7b9ee53848e82554b3a34",
+      "column_names": [
+        "product_id",
+        "product_name",
+        "category",
+        "unit_price",
+        "unit_cost",
+        "supplier",
+        "weight_kg"
+      ],
+      "dtypes": {
+        "product_id": "object",
+        "product_name": "object",
+        "category": "object",
+        "unit_price": "float64",
+        "unit_cost": "float64",
+        "supplier": "object",
+        "weight_kg": "float64"
+      },
+      "missing_cells": 0,
+      "source": "in-memory"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+table,step,rows_affected,detail
+customers,drop exact duplicates,180,
+customers,deduplicate on customer_id,0,kept most complete row
+customers,parse signup_date,0,ISO / dd-mm-yyyy / dd Mon yyyy
+customers,normalise email,354,lower-cased; malformed -> NA
+customers,sentinel age -> NA,81,999 / negative / >100
+customers,impute age,441,"city median, then global median"
+customers,clean customers,180,rows removed in total
+orders,drop exact duplicates,758,
+orders,deduplicate on order_id,0,
+orders,drop unparseable timestamps,379,
+orders,repair category,1513,looked up from products
+orders,clip quantity,151,<=0 -> 1
+orders,repair gross_amount,375,recomputed 375 rows; 751 refunds flagged
+orders,sentinel shipping_days -> median,151,
+support_tickets,deduplicate on ticket_id,0,
+support_tickets,drop unparseable created_at,0,
+support_tickets,sentinel resolution_hours -> median,34,
+support_tickets,clip sentiment_score,34,"to [-1, 1]"
+support_tickets,normalise ticket notes,418,missing -> empty string

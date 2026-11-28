@@ -1,0 +1,21 @@
+{
+  "project": "NovaCart",
+  "stage": "model",
+  "created_at": "2026-11-28T13:32:05",
+  "package_version": "1.0.0",
+  "git_commit": "unknown",
+  "python": "3.12.16",
+  "params": {
+    "champion": "hist_gradient_boosting",
+    "threshold": 0.265511686596263
+  },
+  "datasets": {
+    "churn_pipeline": {
+      "name": "churn_pipeline",
+      "path": "C:\\Users\\ayush\\OneDrive\\Documents\\Default Project\\novacart-churn-intelligence\\models\\churn_pipeline.joblib",
+      "bytes": 3545270,
+      "hash": "173efe6cd8ea5268e940ca25b96deaa09431c496571d69e54c3c610c60312661",
+      "source": "file"
+    }
+  }
+}

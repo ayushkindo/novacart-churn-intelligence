@@ -1,0 +1,9 @@
+{
+  "rows": 10687,
+  "features": 52,
+  "churn_rate_pct": 10.41,
+  "churn_count": 1113,
+  "retained_count": 9574,
+  "cutoff_date": "2025-03-31",
+  "label_window_days": 90
+}

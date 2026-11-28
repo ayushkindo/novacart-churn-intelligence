@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_price,unit_cost,supplier,weight_kg
+P0001,Ridge Fleece 281,Apparel,909.37,502.55,Himalaya Works,6.34
+P0002,Granite Trekking Trouser 549,Apparel,596.31,364.89,Ghats Gear,6.03
+P0003,Granite Fleece 182,Apparel,778.31,517.94,Northwind Supply,0.51
+P0004,Glacier Stove 161,Cooking,543.66,345.18,BluePeak,5.82
+P0005,Summit Trekking Trouser 591,Apparel,806.55,572.24,Himalaya Works,4.47
+P0006,Meadow Fleece 168,Apparel,454.08,286.57,Northwind Supply,1.31
+P0007,Ridge Expedition Tent 945,Tents,382.43,213.87,Northwind Supply,5.43
+P0008,Trailhead Jacket 856,Apparel,417.37,219.89,Ghats Gear,1.95
+P0009,Summit Fleece 816,Apparel,874.28,627.94,Deccan Outfitters,4.36
+P0010,Granite Jacket 133,Apparel,464.65,271.12,Himalaya Works,0.83
+P0011,Ridge Fleece 616,Apparel,238.51,127.94,Deccan Outfitters,3.64
+P0012,Trailhead Sandals 983,Footwear,496.81,305.63,Ghats Gear,2.71
+P0013,Summit Stove 924,Cooking,362.96,236.82,Ghats Gear,4.34
+P0014,Granite Hiking Boot 475,Footwear,849.01,528.48,BluePeak,1.17
+P0015,Alpine Tent 744,Tents,311.78,189.92,Himalaya Works,3.31
+P0016,Glacier Dome Tent 314,Tents,867.8,545.46,Ghats Gear,4.13
+P0017,Alpine Rucksack 429,Backpacks,290.76,142.22,BluePeak,4.58
+P0018,Meadow Liner 809,Sleeping Bags,494.75,271.1,Northwind Supply,1.84
+P0019,Meadow Dome Tent 748,Tents,955.44,641.51,Ghats Gear,3.81
+P0020,Granite Down Quilt 696,Sleeping Bags,626.2,342.74,Northwind Supply,4.11
+P0021,Glacier Trail Shoe 807,Footwear,342.78,212.59,Himalaya Works,3.26
+P0022,Summit Daypack 813,Backpacks,1345.9,779.23,Himalaya Works,6.02
+P0023,Trailhead Hiking Boot 236,Footwear,853.49,609.84,BluePeak,3.19
+P0024,Alpine Jacket 496,Apparel,1804.79,1086.9,BluePeak,3.76
+P0025,Trailhead Rucksack 863,Backpacks,384.86,229.01,Northwind Supply,0.24
+P0026,Meadow Stove 383,Cooking,551.56,323.78,Himalaya Works,4.4
+P0027,Glacier Sleeping Bag 388,Sleeping Bags,1591.39,852.23,Himalaya Works,5.96
+P0028,Alpine Sleeping Bag 378,Sleeping Bags,403.88,254.84,BluePeak,5.27
+P0029,Meadow Backpack 914,Backpacks,743.76,443.57,Ghats Gear,6.09
+P0030,Alpine Down Quilt 236,Sleeping Bags,306.71,147.78,BluePeak,4.89
+P0031,Meadow Stove 119,Cooking,704.3,453.69,Deccan Outfitters,4.33
+P0032,Alpine Rucksack 104,Backpacks,1400.61,920.21,BluePeak,1.64
+P0033,Granite Tent 430,Tents,545.26,369.13,Northwind Supply,5.7
+P0034,Trailhead Sleeping Bag 548,Sleeping Bags,857.34,417.32,Northwind Supply,1.02
+P0035,Summit Tent 971,Tents,632.59,352.58,Himalaya Works,3.34
+P0036,Canyon Trekking Trouser 122,Apparel,371.3,195.68,Deccan Outfitters,4.83
+P0037,Alpine Dome Tent 974,Tents,787.36,491.77,Ghats Gear,3.23
+P0038,Meadow Jacket 548,Apparel,552.81,275.32,Himalaya Works,3.65
+P0039,Alpine Trekking Trouser 105,Apparel,632.56,391.82,BluePeak,3.91
+P0040,Granite Headlamp 861,Navigation,269.11,143.07,Himalaya Works,0.8
+P0041,Granite Stove 787,Cooking,184.75,109.49,Deccan Outfitters,5.65
+P0042,Ridge Trail Shoe 965,Footwear,371.57,209.39,BluePeak,3.0
+P0043,Summit Sleeping Bag 962,Sleeping Bags,329.23,172.52,Himalaya Works,0.53
+P0044,Summit Hiking Boot 930,Footwear,1557.42,1005.35,Himalaya Works,5.99
+P0045,Trailhead Sleeping Bag 585,Sleeping Bags,559.14,387.08,Himalaya Works,0.45
+P0046,Alpine Liner 821,Sleeping Bags,780.04,434.19,Ghats Gear,2.14
+P0047,Meadow Sandals 543,Footwear,404.7,287.16,Himalaya Works,1.62
+P0048,Canyon Down Quilt 106,Sleeping Bags,744.13,526.98,Ghats Gear,3.45
+P0049,Granite Tent 719,Tents,695.42,346.35,Himalaya Works,5.5
+P0050,Meadow GPS Device 664,Navigation,464.36,247.47,Deccan Outfitters,5.09
+P0051,Canyon Expedition Tent 849,Tents,654.52,336.54,Northwind Supply,2.56
+P0052,Trailhead Jacket 248,Apparel,490.51,296.91,Northwind Supply,1.59
+P0053,Trailhead Daypack 264,Backpacks,502.36,315.95,Deccan Outfitters,2.0
+P0054,Meadow Headlamp 513,Navigation,1560.52,1000.59,Northwind Supply,5.53
+P0055,Granite Jacket 165,Apparel,511.26,290.45,Ghats Gear,4.8
+P0056,Glacier Down Quilt 671,Sleeping Bags,541.93,310.28,Himalaya Works,4.74
+P0057,Meadow Dome Tent 252,Tents,580.09,284.17,BluePeak,3.9
+P0058,Granite Trekking Trouser 748,Apparel,344.62,227.17,Northwind Supply,0.71
+P0059,Summit Trail Shoe 527,Footwear,1136.17,661.95,Northwind Supply,3.44
+P0060,Granite Trekking Trouser 225,Apparel,1463.98,843.4,BluePeak,0.87
+P0061,Alpine Expedition Tent 928,Tents,737.01,456.6,Deccan Outfitters,4.4
+P0062,Meadow Rucksack 814,Backpacks,684.66,448.5,Ghats Gear,2.11
+P0063,Summit Expedition Tent 763,Tents,1043.05,641.37,Ghats Gear,4.77
+P0064,Meadow Sandals 225,Footwear,672.68,406.94,Ghats Gear,6.41
+P0065,Meadow Trekking Trouser 889,Apparel,816.29,421.1,Deccan Outfitters,0.88
+P0066,Glacier Trail Shoe 749,Footwear,638.64,390.19,BluePeak,1.99
+P0067,Ridge Backpack 763,Backpacks,766.47,382.91,Deccan Outfitters,0.81
+P0068,Meadow GPS Device 138,Navigation,464.3,241.04,Himalaya Works,6.49
+P0069,Glacier Jacket 876,Apparel,914.22,461.42,Himalaya Works,1.64
+P0070,Granite Expedition Tent 359,Tents,945.1,473.92,Deccan Outfitters,0.33
+P0071,Alpine Tent 965,Tents,201.1,106.11,Ghats Gear,5.54
+P0072,Granite Expedition Tent 860,Tents,514.56,275.13,Deccan Outfitters,5.46
+P0073,Summit Dome Tent 177,Tents,1267.08,720.71,BluePeak,1.09
+P0074,Summit Jacket 569,Apparel,494.27,271.66,BluePeak,4.01
+P0075,Canyon Tent 512,Tents,781.4,396.8,Deccan Outfitters,1.21
+P0076,Summit Expedition Tent 588,Tents,334.17,203.83,Deccan Outfitters,4.17
+P0077,Summit Hiking Boot 476,Footwear,1244.34,805.93,Northwind Supply,4.58
+P0078,Meadow Fleece 721,Apparel,743.12,444.38,Northwind Supply,3.13
+P0079,Summit Expedition Tent 652,Tents,657.28,425.18,Northwind Supply,4.01
+P0080,Ridge Trekking Trouser 953,Apparel,380.56,254.13,Northwind Supply,2.13
+P0081,Ridge Tent 185,Tents,1746.69,1163.05,Northwind Supply,3.72
+P0082,Glacier Fleece 321,Apparel,666.43,429.25,Deccan Outfitters,3.61
+P0083,Glacier Daypack 826,Backpacks,2511.71,1499.35,Deccan Outfitters,5.77
+P0084,Canyon Headlamp 321,Navigation,548.0,289.36,Ghats Gear,5.46
+P0085,Alpine Trail Shoe 838,Footwear,867.9,449.5,Himalaya Works,1.9
+P0086,Summit Daypack 911,Backpacks,1006.82,545.45,Himalaya Works,5.39
+P0087,Trailhead Cook Set 700,Cooking,984.71,566.99,Himalaya Works,2.44
+P0088,Meadow GPS Device 792,Navigation,764.47,493.37,Deccan Outfitters,4.61
+P0089,Glacier Rucksack 780,Backpacks,574.01,384.49,Northwind Supply,1.15
+P0090,Granite Down Quilt 280,Sleeping Bags,1474.27,864.76,BluePeak,6.44
+P0091,Ridge Dome Tent 851,Tents,471.82,330.65,Deccan Outfitters,2.88
+P0092,Summit Rucksack 945,Backpacks,358.66,180.15,Himalaya Works,1.59
+P0093,Ridge Sleeping Bag 112,Sleeping Bags,1131.5,680.72,Himalaya Works,1.66
+P0094,Glacier Water Filter 814,Cooking,545.35,304.93,Deccan Outfitters,0.47
+P0095,Canyon Rucksack 397,Backpacks,866.5,448.26,Northwind Supply,5.02
+P0096,Canyon Cook Set 208,Cooking,508.32,294.36,BluePeak,2.28
+P0097,Canyon Sandals 997,Footwear,369.13,230.47,BluePeak,4.14
+P0098,Trailhead Sleeping Bag 646,Sleeping Bags,903.86,645.39,BluePeak,2.97
+P0099,Canyon Backpack 253,Backpacks,579.76,378.74,Deccan Outfitters,4.16
+P0100,Canyon Headlamp 685,Navigation,1195.56,642.32,BluePeak,4.71
+P0101,Granite Compass 555,Navigation,333.73,231.15,Deccan Outfitters,2.92
+P0102,Glacier Sandals 238,Footwear,1459.89,706.15,Ghats Gear,4.8
+P0103,Trailhead Fleece 556,Apparel,242.63,172.31,Deccan Outfitters,3.23
+P0104,Ridge Headlamp 166,Navigation,226.73,140.85,Deccan Outfitters,0.64
+P0105,Granite Hiking Boot 314,Footwear,810.48,423.54,Himalaya Works,2.49
+P0106,Alpine Dome Tent 690,Tents,684.99,375.93,Deccan Outfitters,5.64
+P0107,Granite Fleece 191,Apparel,687.39,456.23,Deccan Outfitters,5.59
+P0108,Canyon Expedition Tent 782,Tents,428.03,305.14,Northwind Supply,5.83
+P0109,Summit Jacket 800,Apparel,159.65,101.61,BluePeak,2.01
+P0110,Ridge Hiking Boot 878,Footwear,514.18,260.81,Himalaya Works,0.64
+P0111,Glacier Daypack 673,Backpacks,884.09,424.63,Ghats Gear,2.71
+P0112,Canyon Tent 545,Tents,232.32,145.39,BluePeak,3.28
+P0113,Trailhead Tent 598,Tents,327.98,220.25,Himalaya Works,3.0
+P0114,Trailhead Trekking Trouser 965,Apparel,503.67,246.69,Deccan Outfitters,3.56
+P0115,Meadow Down Quilt 900,Sleeping Bags,235.54,151.2,BluePeak,3.49
+P0116,Canyon Jacket 868,Apparel,699.11,453.13,Ghats Gear,2.16
+P0117,Granite Dome Tent 325,Tents,743.83,435.32,Deccan Outfitters,5.12
+P0118,Ridge Rucksack 329,Backpacks,1198.05,668.63,BluePeak,5.88
+P0119,Summit Fleece 484,Apparel,929.77,646.7,Deccan Outfitters,6.21
+P0120,Ridge Sandals 764,Footwear,1016.0,497.49,Himalaya Works,0.36

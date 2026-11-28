@@ -1,0 +1,884 @@
+2026-11-28 12:49:10 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:49:10 | INFO     | novacart.__main__ | Generating synthetic NovaCart data (seed=42)
+2026-11-28 12:49:10 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:49:38 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:49:38 | INFO     | novacart.__main__ | Generating synthetic NovaCart data (seed=42)
+2026-11-28 12:49:38 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | customers.csv        12180 rows x 14 cols
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | orders.csv           76039 rows x 14 cols
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | products.csv           120 rows x 7 cols
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | support_tickets.csv   8671 rows x 9 cols
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | web_sessions.json    15628 sessions
+2026-11-28 12:49:42 | INFO     | novacart.__main__ | Activated cohort: 10689 customers | churn rate 14.76%
+2026-11-28 12:50:08 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:50:08 | INFO     | novacart.__main__ | Generating synthetic NovaCart data (seed=42)
+2026-11-28 12:50:08 | INFO     | novacart.__main__ | ==========================================================================
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | customers.csv        12180 rows x 14 cols
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | orders.csv           76560 rows x 14 cols
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | products.csv           120 rows x 7 cols
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | support_tickets.csv   8162 rows x 9 cols
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | web_sessions.json    15663 sessions
+2026-11-28 12:50:13 | INFO     | novacart.__main__ | Activated cohort: 10689 customers | churn rate 9.94%
+2026-11-28 12:53:38 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 12:53:39 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 12:53:39 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 12:53:39 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 12:53:39 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] drop unparseable timestamps       75802 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] repair category                       0 rows  looked up from products
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] clip quantity                         0 rows  <=0 -> 1
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] repair gross_amount                   0 rows  recomputed 0 rows; 0 refunds flagged
+2026-11-28 12:53:39 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 12:53:39 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 12:53:39 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 12:53:39 | INFO     | novacart.validate | validated customers        0/0 rules passed
+2026-11-28 12:53:39 | INFO     | novacart.validate | validated orders           0/0 rules passed
+2026-11-28 12:53:39 | INFO     | novacart.validate | validated support_tickets  0/0 rules passed
+2026-11-28 12:53:39 | INFO     | novacart.warehouse | warehouse: customers         12000 rows
+2026-11-28 12:53:39 | INFO     | novacart.warehouse | warehouse: orders                0 rows
+2026-11-28 12:53:39 | INFO     | novacart.warehouse | warehouse: products            120 rows
+2026-11-28 12:53:39 | INFO     | novacart.warehouse | warehouse: support_tickets    8162 rows
+2026-11-28 12:53:39 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 12:53:39 | INFO     | novacart.warehouse | customer_base built: 12000 customers
+2026-11-28 12:54:17 | INFO     | novacart.validate | validated customers        0/4 rules passed
+2026-11-28 12:54:45 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 12:54:45 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 12:54:45 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 12:54:45 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 12:54:45 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 12:54:45 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 12:54:45 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 12:54:46 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 12:54:46 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 12:54:46 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 12:54:46 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] repair category                    1511 rows  looked up from products
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] repair gross_amount                 372 rows  recomputed 372 rows; 754 refunds flagged
+2026-11-28 12:54:46 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    149 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 12:54:46 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 12:54:46 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 12:54:46 | INFO     | novacart.validate | validated customers        0/0 rules passed
+2026-11-28 12:54:46 | INFO     | novacart.validate | validated orders           0/1 rules passed
+2026-11-28 12:54:46 | INFO     | novacart.validate | validated support_tickets  0/0 rules passed
+2026-11-28 13:00:06 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:06 | INFO     | novacart.pipeline | STAGE 1/5 - generate synthetic data
+2026-11-28 13:00:06 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:06 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:00:06 | INFO     | novacart.generate_data | Generating synthetic NovaCart data (seed=42)
+2026-11-28 13:00:06 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | customers.csv        12180 rows x 14 cols
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | orders.csv           76560 rows x 14 cols
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | products.csv           120 rows x 7 cols
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | support_tickets.csv   8162 rows x 9 cols
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | web_sessions.json    15663 sessions
+2026-11-28 13:00:11 | INFO     | novacart.generate_data | Activated cohort: 10689 customers | churn rate 9.94%
+2026-11-28 13:00:11 | INFO     | novacart.versioning | manifest written: raw_20261128_130011.json
+2026-11-28 13:00:11 | INFO     | novacart.__main__ | stage 'generate' finished in 5.0s
+2026-11-28 13:00:15 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:15 | INFO     | novacart.pipeline | STAGE 2/5 - clean, transform and validate
+2026-11-28 13:00:15 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:15 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:00:15 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:00:15 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:00:15 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.pipeline | raw validation: {'generated_at': '2026-11-28T13:00:15', 'rules': 61, 'passed': 45, 'failed_errors': 16, 'failed_warnings': 0, 'pass_rate_pct': 73.77, 'status': 'FAIL'}
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 13:00:15 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] repair category                    1511 rows  looked up from products
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] repair gross_amount                 372 rows  recomputed 372 rows; 754 refunds flagged
+2026-11-28 13:00:15 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    149 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 13:00:15 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 13:00:15 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:00:15 | INFO     | novacart.pipeline | clean validation: {'generated_at': '2026-11-28T13:00:15', 'rules': 64, 'passed': 63, 'failed_errors': 0, 'failed_warnings': 1, 'pass_rate_pct': 98.44, 'status': 'PASS'}
+2026-11-28 13:00:16 | INFO     | novacart.versioning | manifest written: clean_20261128_130016.json
+2026-11-28 13:00:16 | INFO     | novacart.__main__ | stage 'clean' finished in 1.0s
+2026-11-28 13:00:24 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:24 | INFO     | novacart.pipeline | STAGE 3/5 - build SQL warehouse
+2026-11-28 13:00:24 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:25 | INFO     | novacart.warehouse | warehouse: customers         12000 rows
+2026-11-28 13:00:25 | INFO     | novacart.warehouse | warehouse: orders            75423 rows
+2026-11-28 13:00:25 | INFO     | novacart.warehouse | warehouse: products            120 rows
+2026-11-28 13:00:25 | INFO     | novacart.warehouse | warehouse: support_tickets    8162 rows
+2026-11-28 13:00:26 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:00:26 | INFO     | novacart.warehouse | customer_base built: 12000 customers
+2026-11-28 13:00:26 | INFO     | novacart.pipeline | customer_base: 12000 customers x 27 columns
+2026-11-28 13:00:26 | INFO     | novacart.__main__ | stage 'warehouse' finished in 1.3s
+2026-11-28 13:00:29 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:29 | INFO     | novacart.pipeline | STAGE 4/5 - engineer features
+2026-11-28 13:00:29 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:29 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:00:29 | INFO     | novacart.build | Building the modelling dataset
+2026-11-28 13:00:29 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:00:29 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:00:49 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:49 | INFO     | novacart.pipeline | STAGE 4/5 - engineer features
+2026-11-28 13:00:49 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:49 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:00:49 | INFO     | novacart.build | Building the modelling dataset
+2026-11-28 13:00:49 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:00:49 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:00:50 | INFO     | novacart.build | cohort filter: 10683 -> 10683 customers (activated, tenure >= 180 days)
+2026-11-28 13:00:50 | INFO     | novacart.build | modelling dataset: 10683 rows x 68 columns | churn rate 10.43%
+2026-11-28 13:00:50 | INFO     | novacart.build | wrote modeling_dataset.parquet, feature_dictionary.csv, label_summary.json
+2026-11-28 13:00:50 | INFO     | novacart.versioning | manifest written: features_20261128_130050.json
+2026-11-28 13:00:50 | INFO     | novacart.__main__ | stage 'features' finished in 0.8s
+2026-11-28 13:00:59 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:59 | INFO     | novacart.pipeline | STAGE 5/5 - train, evaluate and track
+2026-11-28 13:00:59 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:00:59 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:00:59 | INFO     | novacart.train | Training 3 model(s) | SMOTE=True
+2026-11-28 13:00:59 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:00:59 | INFO     | novacart.train | loaded modelling dataset: 10683 rows x 68 columns
+2026-11-28 13:01:00 | INFO     | novacart.train | train=8546 (10.43% churn)  test=2137 (10.44% churn)
+2026-11-28 13:01:00 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:01:00 | INFO     | novacart.train | training logistic_regression
+2026-11-28 13:01:00 | INFO     | novacart.train |   fold 1/5  auc=0.9999  pr_auc=0.9991  f1=0.983
+2026-11-28 13:01:00 | INFO     | novacart.train |   fold 2/5  auc=0.9998  pr_auc=0.9983  f1=0.978
+2026-11-28 13:01:01 | INFO     | novacart.train |   fold 3/5  auc=0.9998  pr_auc=0.9985  f1=0.986
+2026-11-28 13:01:01 | INFO     | novacart.train |   fold 4/5  auc=0.9999  pr_auc=0.9992  f1=0.983
+2026-11-28 13:01:01 | INFO     | novacart.train |   fold 5/5  auc=0.9999  pr_auc=0.9994  f1=0.989
+2026-11-28 13:01:02 | INFO     | novacart.train | logistic_regression: test roc_auc=1.0000 pr_auc=0.9999 f1=0.991 recall=0.987 @ threshold=0.720 (2.2s)
+2026-11-28 13:01:02 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:01:02 | INFO     | novacart.train | training random_forest
+2026-11-28 13:01:03 | INFO     | novacart.train |   fold 1/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:04 | INFO     | novacart.train |   fold 2/5  auc=1.0000  pr_auc=0.9999  f1=0.994
+2026-11-28 13:01:05 | INFO     | novacart.train |   fold 3/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:06 | INFO     | novacart.train |   fold 4/5  auc=1.0000  pr_auc=1.0000  f1=0.997
+2026-11-28 13:01:07 | INFO     | novacart.train |   fold 5/5  auc=1.0000  pr_auc=0.9999  f1=0.994
+2026-11-28 13:01:08 | INFO     | novacart.train | random_forest: test roc_auc=1.0000 pr_auc=1.0000 f1=0.998 recall=1.000 @ threshold=0.479 (5.5s)
+2026-11-28 13:01:08 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:01:08 | INFO     | novacart.train | training hist_gradient_boosting
+2026-11-28 13:01:10 | INFO     | novacart.train |   fold 1/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:11 | INFO     | novacart.train |   fold 2/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:12 | INFO     | novacart.train |   fold 3/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:14 | INFO     | novacart.train |   fold 4/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:15 | INFO     | novacart.train |   fold 5/5  auc=1.0000  pr_auc=1.0000  f1=1.000
+2026-11-28 13:01:17 | INFO     | novacart.train | hist_gradient_boosting: test roc_auc=1.0000 pr_auc=1.0000 f1=1.000 recall=1.000 @ threshold=1.000 (8.7s)
+2026-11-28 13:01:17 | INFO     | novacart.train | champion selected on pr_auc: random_forest
+2026-11-28 13:01:17 | INFO     | novacart.train | champion artifact written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:01:28 | INFO     | novacart.registry | model card written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\model_card.md
+2026-11-28 13:01:28 | INFO     | novacart.versioning | manifest written: model_20261128_130128.json
+2026-11-28 13:01:28 | INFO     | novacart.__main__ | stage 'train' finished in 29.0s
+2026-11-28 13:01:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:01:53 | INFO     | novacart.pipeline | STAGE 3/5 - build SQL warehouse
+2026-11-28 13:01:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:01:54 | INFO     | novacart.warehouse | warehouse: customers         12000 rows
+2026-11-28 13:01:54 | INFO     | novacart.warehouse | warehouse: orders            75423 rows
+2026-11-28 13:01:54 | INFO     | novacart.warehouse | warehouse: products            120 rows
+2026-11-28 13:01:54 | INFO     | novacart.warehouse | warehouse: support_tickets    8162 rows
+2026-11-28 13:01:54 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:01:54 | INFO     | novacart.warehouse | customer_base built: 12000 customers
+2026-11-28 13:01:54 | INFO     | novacart.pipeline | customer_base: 12000 customers x 27 columns
+2026-11-28 13:01:54 | INFO     | novacart.__main__ | stage 'warehouse' finished in 1.2s
+2026-11-28 13:01:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:01:58 | INFO     | novacart.pipeline | STAGE 4/5 - engineer features
+2026-11-28 13:01:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:01:58 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:01:58 | INFO     | novacart.build | Building the modelling dataset
+2026-11-28 13:01:58 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:01:58 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:01:59 | INFO     | novacart.build | cohort filter: 10683 -> 10683 customers (activated, tenure >= 180 days)
+2026-11-28 13:01:59 | INFO     | novacart.build | modelling dataset: 10683 rows x 68 columns | churn rate 10.43%
+2026-11-28 13:01:59 | INFO     | novacart.build | wrote modeling_dataset.parquet, feature_dictionary.csv, label_summary.json
+2026-11-28 13:01:59 | INFO     | novacart.versioning | manifest written: features_20261128_130159.json
+2026-11-28 13:01:59 | INFO     | novacart.__main__ | stage 'features' finished in 0.7s
+2026-11-28 13:02:02 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:02:02 | INFO     | novacart.pipeline | STAGE 5/5 - train, evaluate and track
+2026-11-28 13:02:02 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:02:02 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:02:02 | INFO     | novacart.train | Training 3 model(s) | SMOTE=True
+2026-11-28 13:02:02 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:02:02 | INFO     | novacart.train | loaded modelling dataset: 10683 rows x 68 columns
+2026-11-28 13:02:02 | INFO     | novacart.train | train=8546 (10.43% churn)  test=2137 (10.44% churn)
+2026-11-28 13:02:02 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:02:02 | INFO     | novacart.train | training logistic_regression
+2026-11-28 13:02:03 | INFO     | novacart.train |   fold 1/5  auc=0.9305  pr_auc=0.7995  f1=0.590
+2026-11-28 13:02:04 | INFO     | novacart.train |   fold 2/5  auc=0.8773  pr_auc=0.6970  f1=0.539
+2026-11-28 13:02:04 | INFO     | novacart.train |   fold 3/5  auc=0.9177  pr_auc=0.7469  f1=0.579
+2026-11-28 13:02:05 | INFO     | novacart.train |   fold 4/5  auc=0.9131  pr_auc=0.7524  f1=0.572
+2026-11-28 13:02:06 | INFO     | novacart.train |   fold 5/5  auc=0.9044  pr_auc=0.7610  f1=0.554
+2026-11-28 13:02:07 | INFO     | novacart.train | logistic_regression: test roc_auc=0.9358 pr_auc=0.7971 f1=0.756 recall=0.673 @ threshold=0.883 (4.1s)
+2026-11-28 13:02:07 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:02:07 | INFO     | novacart.train | training random_forest
+2026-11-28 13:02:08 | INFO     | novacart.train |   fold 1/5  auc=0.9073  pr_auc=0.7294  f1=0.651
+2026-11-28 13:02:09 | INFO     | novacart.train |   fold 2/5  auc=0.8905  pr_auc=0.7035  f1=0.646
+2026-11-28 13:02:10 | INFO     | novacart.train |   fold 3/5  auc=0.9107  pr_auc=0.7286  f1=0.638
+2026-11-28 13:02:11 | INFO     | novacart.train |   fold 4/5  auc=0.8968  pr_auc=0.6907  f1=0.645
+2026-11-28 13:02:12 | INFO     | novacart.train |   fold 5/5  auc=0.8924  pr_auc=0.7321  f1=0.697
+2026-11-28 13:02:14 | INFO     | novacart.train | random_forest: test roc_auc=0.9259 pr_auc=0.7865 f1=0.722 recall=0.664 @ threshold=0.505 (6.7s)
+2026-11-28 13:02:14 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:02:14 | INFO     | novacart.train | training hist_gradient_boosting
+2026-11-28 13:02:17 | INFO     | novacart.train |   fold 1/5  auc=0.9245  pr_auc=0.8080  f1=0.765
+2026-11-28 13:02:21 | INFO     | novacart.train |   fold 2/5  auc=0.8819  pr_auc=0.7225  f1=0.676
+2026-11-28 13:02:26 | INFO     | novacart.train |   fold 3/5  auc=0.9008  pr_auc=0.7480  f1=0.705
+2026-11-28 13:02:29 | INFO     | novacart.train |   fold 4/5  auc=0.9069  pr_auc=0.7568  f1=0.727
+2026-11-28 13:02:35 | INFO     | novacart.train |   fold 5/5  auc=0.9073  pr_auc=0.7836  f1=0.747
+2026-11-28 13:02:40 | INFO     | novacart.train | hist_gradient_boosting: test roc_auc=0.9286 pr_auc=0.8106 f1=0.786 recall=0.691 @ threshold=0.519 (25.4s)
+2026-11-28 13:02:40 | INFO     | novacart.train | champion selected on pr_auc: hist_gradient_boosting
+2026-11-28 13:02:40 | INFO     | novacart.train | champion artifact written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:02:48 | INFO     | novacart.registry | model card written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\model_card.md
+2026-11-28 13:02:48 | INFO     | novacart.versioning | manifest written: model_20261128_130248.json
+2026-11-28 13:02:48 | INFO     | novacart.__main__ | stage 'train' finished in 46.1s
+2026-11-28 13:02:59 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:02:59 | INFO     | novacart.pipeline | STAGE 5/5 - train, evaluate and track
+2026-11-28 13:02:59 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:02:59 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:02:59 | INFO     | novacart.train | Training 3 model(s) | SMOTE=True
+2026-11-28 13:02:59 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:02:59 | INFO     | novacart.train | loaded modelling dataset: 10683 rows x 68 columns
+2026-11-28 13:02:59 | INFO     | novacart.train | train=8546 (10.43% churn)  test=2137 (10.44% churn)
+2026-11-28 13:02:59 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:02:59 | INFO     | novacart.train | training logistic_regression
+2026-11-28 13:03:00 | INFO     | novacart.train |   fold 1/5  auc=0.9305  pr_auc=0.7995  f1=0.590
+2026-11-28 13:03:01 | INFO     | novacart.train |   fold 2/5  auc=0.8773  pr_auc=0.6970  f1=0.539
+2026-11-28 13:03:01 | INFO     | novacart.train |   fold 3/5  auc=0.9177  pr_auc=0.7469  f1=0.579
+2026-11-28 13:03:02 | INFO     | novacart.train |   fold 4/5  auc=0.9131  pr_auc=0.7524  f1=0.572
+2026-11-28 13:03:03 | INFO     | novacart.train |   fold 5/5  auc=0.9044  pr_auc=0.7610  f1=0.554
+2026-11-28 13:03:04 | INFO     | novacart.train | logistic_regression: test roc_auc=0.9358 pr_auc=0.7971 f1=0.756 recall=0.673 @ threshold=0.883 (4.2s)
+2026-11-28 13:03:04 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:03:04 | INFO     | novacart.train | training random_forest
+2026-11-28 13:03:05 | INFO     | novacart.train |   fold 1/5  auc=0.9073  pr_auc=0.7294  f1=0.651
+2026-11-28 13:03:06 | INFO     | novacart.train |   fold 2/5  auc=0.8905  pr_auc=0.7035  f1=0.646
+2026-11-28 13:03:07 | INFO     | novacart.train |   fold 3/5  auc=0.9107  pr_auc=0.7286  f1=0.638
+2026-11-28 13:03:08 | INFO     | novacart.train |   fold 4/5  auc=0.8968  pr_auc=0.6907  f1=0.645
+2026-11-28 13:03:09 | INFO     | novacart.train |   fold 5/5  auc=0.8924  pr_auc=0.7321  f1=0.697
+2026-11-28 13:03:11 | INFO     | novacart.train | random_forest: test roc_auc=0.9259 pr_auc=0.7865 f1=0.722 recall=0.664 @ threshold=0.505 (7.2s)
+2026-11-28 13:03:11 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:03:11 | INFO     | novacart.train | training hist_gradient_boosting
+2026-11-28 13:03:15 | INFO     | novacart.train |   fold 1/5  auc=0.9245  pr_auc=0.8080  f1=0.765
+2026-11-28 13:03:19 | INFO     | novacart.train |   fold 2/5  auc=0.8819  pr_auc=0.7225  f1=0.676
+2026-11-28 13:03:23 | INFO     | novacart.train |   fold 3/5  auc=0.9008  pr_auc=0.7480  f1=0.705
+2026-11-28 13:03:27 | INFO     | novacart.train |   fold 4/5  auc=0.9069  pr_auc=0.7568  f1=0.727
+2026-11-28 13:03:33 | INFO     | novacart.train |   fold 5/5  auc=0.9073  pr_auc=0.7836  f1=0.747
+2026-11-28 13:03:37 | INFO     | novacart.train | hist_gradient_boosting: test roc_auc=0.9286 pr_auc=0.8106 f1=0.786 recall=0.691 @ threshold=0.519 (25.6s)
+2026-11-28 13:03:37 | INFO     | novacart.train | champion selected on pr_auc: hist_gradient_boosting
+2026-11-28 13:03:49 | WARNING  | novacart.train | model registry step skipped: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['imblearn.over_sampling._smote.base.SMOTE', 'imblearn.pipeline.Pipeline', 'numpy.dtype'].
+2026-11-28 13:03:49 | INFO     | novacart.train | MLflow run logged: 8b1f833ba9ce4458b3a8c889df9b7c7a
+2026-11-28 13:03:50 | WARNING  | novacart.train | model registry step skipped: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['imblearn.over_sampling._smote.base.SMOTE', 'imblearn.pipeline.Pipeline', 'numpy.dtype', 'sklearn.tree._tree.Tree'].
+
+- sklearn.tree._tree.Tree: sklearn.tree._tree.Tree (the shared node storage for DecisionTree*, RandomForest*, ExtraTrees*, and GradientBoosting* models) stores raw node indices (left_child, right_child, feature) that scikit-learn indexes into without bounds checking. A malicious file can set these to out-of-range values: skops loads the object successfully, but calling .predict() on it can then crash the process (segfault) or read out-of-bounds memory. If you created the file yourself or otherwise fully trust its source, you can load it with trusted=["sklearn.tree._tree.Tree"].
+
+Only add the specific types you have reviewed and trust to the `trusted` argument; avoid passing everything reported by get_untrusted_types() just to make a file load.
+2026-11-28 13:03:50 | INFO     | novacart.train | MLflow run logged: 7a1e93601f86463abb61ad50dba06b9a
+2026-11-28 13:03:51 | WARNING  | novacart.train | model registry step skipped: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['imblearn.over_sampling._smote.base.SMOTE', 'imblearn.pipeline.Pipeline', 'numpy.dtype', 'sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor'].
+
+- sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor: sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor (used by HistGradientBoosting* models) stores raw node indices (left, right, feature_idx) in its nodes array that scikit-learn indexes into without bounds checking. A malicious file can set these to out-of-range values: skops loads the object successfully, but calling .predict() on it can then crash the process (segfault) or read out-of-bounds memory. If you created the file yourself or otherwise fully trust its source, you can load it with trusted=["sklearn.ensemble._hist_gradient_boosting.predictor.TreePredictor"].
+
+Only add the specific types you have reviewed and trust to the `trusted` argument; avoid passing everything reported by get_untrusted_types() just to make a file load.
+2026-11-28 13:03:51 | INFO     | novacart.train | MLflow run logged: f339f20e525c4346852faacf666655fd
+2026-11-28 13:03:51 | INFO     | novacart.train | champion artifact written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:03:59 | INFO     | novacart.registry | model card written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\model_card.md
+2026-11-28 13:03:59 | INFO     | novacart.versioning | manifest written: model_20261128_130359.json
+2026-11-28 13:03:59 | INFO     | novacart.__main__ | stage 'train' finished in 59.9s
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 13:12:15 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 13:12:15 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:12:15 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:12:15 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:12:17 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:12:17 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:12:17 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:12:17 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:12:17 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:12:18 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 13:14:14 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 13:14:14 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:14:14 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:14:14 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:14:15 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-7\test_automated_profile_writes_0\profile.html
+2026-11-28 13:14:15 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:14:15 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:14:15 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:14:15 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:14:15 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:14:16 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 13:14:33 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 13:14:33 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:14:34 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-8\test_automated_profile_writes_0\profile.html
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 13:14:34 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 13:14:34 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 13:17:22 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:17:22 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:17:22 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:17:22 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:17:23 | INFO     | novacart.acquire | loaded web_sessions.json from disk (8.6 MB)
+2026-11-28 13:17:23 | INFO     | novacart.acquire | flattened sessions -> 15663 rows, 117701 event rows
+2026-11-28 13:17:45 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:17:45 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:17:45 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:17:45 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:17:46 | INFO     | novacart.acquire | loaded web_sessions.json from disk (8.6 MB)
+2026-11-28 13:17:46 | INFO     | novacart.acquire | flattened sessions -> 15663 rows, 117701 event rows
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 13:17:47 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] repair category                    1511 rows  looked up from products
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] repair gross_amount                 372 rows  recomputed 372 rows; 754 refunds flagged
+2026-11-28 13:17:47 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    149 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 13:17:47 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 13:17:47 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:17:47 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:18:38 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:18:38 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:18:38 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:18:38 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:18:39 | INFO     | novacart.acquire | loaded web_sessions.json from disk (8.6 MB)
+2026-11-28 13:18:40 | INFO     | novacart.acquire | flattened sessions -> 15663 rows, 117701 event rows
+2026-11-28 13:18:40 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:18:40 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:18:40 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 13:18:40 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] repair category                    1511 rows  looked up from products
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] repair gross_amount                 372 rows  recomputed 372 rows; 754 refunds flagged
+2026-11-28 13:18:40 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    149 rows  
+2026-11-28 13:18:41 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:18:41 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:18:41 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 13:18:41 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 13:18:41 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 13:18:41 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:18:41 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:18:41 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:19:02 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:19:31 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:19:48 | INFO     | novacart.train | loaded modelling dataset: 10683 rows x 68 columns
+2026-11-28 13:19:49 | WARNING  | novacart.explain | SHAP skipped: estimator is not tree-based
+2026-11-28 13:20:08 | INFO     | novacart.scale_demo | pandas: 0.12s | dask (4 partitions): 0.14s
+2026-11-28 13:20:13 | INFO     | novacart.dashboard_export | static dashboard written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\dashboard_static.html (4800.4 KB)
+2026-11-28 13:20:23 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:20:23 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:20:23 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:20:23 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:20:24 | INFO     | novacart.acquire | loaded web_sessions.json from disk (8.6 MB)
+2026-11-28 13:20:25 | INFO     | novacart.acquire | flattened sessions -> 15663 rows, 117701 event rows
+2026-11-28 13:20:25 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:20:25 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:20:25 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] normalise email                     347 rows  lower-cased; malformed -> NA
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] sentinel age -> NA                   79 rows  999 / negative / >100
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] impute age                          439 rows  city median, then global median
+2026-11-28 13:20:25 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] repair category                    1511 rows  looked up from products
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] repair gross_amount                 372 rows  recomputed 372 rows; 754 refunds flagged
+2026-11-28 13:20:25 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    149 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     40 rows  
+2026-11-28 13:20:25 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 40 rows  to [-1, 1]
+2026-11-28 13:20:26 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              489 rows  missing -> empty string
+2026-11-28 13:20:26 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:20:26 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:20:26 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:20:47 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:20:47 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:20:47 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:20:47 | INFO     | novacart.acquire | loaded support_tickets.csv      8162 rows x 9 cols
+2026-11-28 13:20:48 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\eda_profile.html
+2026-11-28 13:22:00 | INFO     | novacart.__main__ | static dashboard written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\dashboard_static.html (4800.4 KB)
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | NovaCart pipeline | seed=42 | cutoff=2025-03-31
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | STAGE 1/5 - generate synthetic data
+2026-11-28 13:28:58 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:28:58 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:28:58 | INFO     | novacart.generate_data | Generating synthetic NovaCart data (seed=42)
+2026-11-28 13:28:58 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | customers.csv        12180 rows x 14 cols
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | orders.csv           76560 rows x 14 cols
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | products.csv           120 rows x 7 cols
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | support_tickets.csv   6974 rows x 9 cols
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | web_sessions.json    15618 sessions
+2026-11-28 13:29:04 | INFO     | novacart.generate_data | Activated cohort: 10689 customers | churn rate 9.94%
+2026-11-28 13:29:05 | INFO     | novacart.versioning | manifest written: raw_20261128_132905.json
+2026-11-28 13:29:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:05 | INFO     | novacart.pipeline | STAGE 2/5 - clean, transform and validate
+2026-11-28 13:29:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:05 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:29:05 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:29:05 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:29:05 | INFO     | novacart.acquire | loaded support_tickets.csv      6974 rows x 9 cols
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.pipeline | raw validation: {'generated_at': '2026-11-28T13:29:05', 'rules': 61, 'passed': 45, 'failed_errors': 16, 'failed_warnings': 0, 'pass_rate_pct': 73.77, 'status': 'FAIL'}
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] normalise email                     354 rows  lower-cased; malformed -> NA
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] sentinel age -> NA                   81 rows  999 / negative / >100
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] impute age                          441 rows  city median, then global median
+2026-11-28 13:29:05 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] repair category                    1513 rows  looked up from products
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] repair gross_amount                 375 rows  recomputed 375 rows; 751 refunds flagged
+2026-11-28 13:29:05 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    151 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     34 rows  
+2026-11-28 13:29:05 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 34 rows  to [-1, 1]
+2026-11-28 13:29:05 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              418 rows  missing -> empty string
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:29:05 | INFO     | novacart.pipeline | clean validation: {'generated_at': '2026-11-28T13:29:05', 'rules': 64, 'passed': 63, 'failed_errors': 0, 'failed_warnings': 1, 'pass_rate_pct': 98.44, 'status': 'PASS'}
+2026-11-28 13:29:06 | INFO     | novacart.versioning | manifest written: clean_20261128_132906.json
+2026-11-28 13:29:06 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:06 | INFO     | novacart.pipeline | STAGE 3/5 - build SQL warehouse
+2026-11-28 13:29:06 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:06 | INFO     | novacart.warehouse | warehouse: customers         12000 rows
+2026-11-28 13:29:07 | INFO     | novacart.warehouse | warehouse: orders            75423 rows
+2026-11-28 13:29:07 | INFO     | novacart.warehouse | warehouse: products            120 rows
+2026-11-28 13:29:07 | INFO     | novacart.warehouse | warehouse: support_tickets    6974 rows
+2026-11-28 13:29:07 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:29:07 | INFO     | novacart.warehouse | customer_base built: 12000 customers
+2026-11-28 13:29:07 | INFO     | novacart.pipeline | customer_base: 12000 customers x 27 columns
+2026-11-28 13:29:07 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:07 | INFO     | novacart.pipeline | STAGE 4/5 - engineer features
+2026-11-28 13:29:07 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:07 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:29:07 | INFO     | novacart.build | Building the modelling dataset
+2026-11-28 13:29:07 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:29:07 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:29:08 | INFO     | novacart.build | cohort filter: 10687 -> 10687 customers (activated, tenure >= 180 days)
+2026-11-28 13:29:08 | INFO     | novacart.build | modelling dataset: 10687 rows x 68 columns | churn rate 10.41%
+2026-11-28 13:29:08 | INFO     | novacart.build | wrote modeling_dataset.parquet, feature_dictionary.csv, label_summary.json
+2026-11-28 13:29:08 | INFO     | novacart.versioning | manifest written: features_20261128_132908.json
+2026-11-28 13:29:08 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:08 | INFO     | novacart.pipeline | STAGE 5/5 - train, evaluate and track
+2026-11-28 13:29:08 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:29:08 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:29:08 | INFO     | novacart.train | Training 3 model(s) | SMOTE=True
+2026-11-28 13:29:08 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:29:08 | INFO     | novacart.train | loaded modelling dataset: 10687 rows x 68 columns
+2026-11-28 13:29:08 | INFO     | novacart.train | train=8549 (10.41% churn)  test=2138 (10.43% churn)
+2026-11-28 13:29:08 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:29:08 | INFO     | novacart.train | training logistic_regression
+2026-11-28 13:29:09 | INFO     | novacart.train |   fold 1/5  auc=0.7208  pr_auc=0.2066  f1=0.302
+2026-11-28 13:29:10 | INFO     | novacart.train |   fold 2/5  auc=0.7162  pr_auc=0.2169  f1=0.299
+2026-11-28 13:29:11 | INFO     | novacart.train |   fold 3/5  auc=0.7035  pr_auc=0.2433  f1=0.290
+2026-11-28 13:29:12 | INFO     | novacart.train |   fold 4/5  auc=0.7207  pr_auc=0.2075  f1=0.282
+2026-11-28 13:29:12 | INFO     | novacart.train |   fold 5/5  auc=0.7307  pr_auc=0.2094  f1=0.306
+2026-11-28 13:29:14 | INFO     | novacart.train | logistic_regression: test roc_auc=0.7370 pr_auc=0.2373 f1=0.293 recall=0.655 @ threshold=0.490 (6.0s)
+2026-11-28 13:29:14 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:29:14 | INFO     | novacart.train | training random_forest
+2026-11-28 13:29:15 | INFO     | novacart.train |   fold 1/5  auc=0.7369  pr_auc=0.2158  f1=0.104
+2026-11-28 13:29:17 | INFO     | novacart.train |   fold 2/5  auc=0.7075  pr_auc=0.2208  f1=0.140
+2026-11-28 13:29:18 | INFO     | novacart.train |   fold 3/5  auc=0.7098  pr_auc=0.2120  f1=0.096
+2026-11-28 13:29:19 | INFO     | novacart.train |   fold 4/5  auc=0.7034  pr_auc=0.1845  f1=0.055
+2026-11-28 13:29:20 | INFO     | novacart.train |   fold 5/5  auc=0.7125  pr_auc=0.2030  f1=0.105
+2026-11-28 13:29:22 | INFO     | novacart.train | random_forest: test roc_auc=0.7227 pr_auc=0.1982 f1=0.302 recall=0.574 @ threshold=0.303 (7.1s)
+2026-11-28 13:29:22 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:29:22 | INFO     | novacart.train | training hist_gradient_boosting
+2026-11-28 13:29:26 | INFO     | novacart.train |   fold 1/5  auc=0.7266  pr_auc=0.2074  f1=0.021
+2026-11-28 13:29:32 | INFO     | novacart.train |   fold 2/5  auc=0.7113  pr_auc=0.2255  f1=0.062
+2026-11-28 13:29:36 | INFO     | novacart.train |   fold 3/5  auc=0.7108  pr_auc=0.2223  f1=0.053
+2026-11-28 13:29:41 | INFO     | novacart.train |   fold 4/5  auc=0.7129  pr_auc=0.2101  f1=0.031
+2026-11-28 13:29:46 | INFO     | novacart.train |   fold 5/5  auc=0.7087  pr_auc=0.2170  f1=0.074
+2026-11-28 13:29:50 | INFO     | novacart.train | hist_gradient_boosting: test roc_auc=0.7491 pr_auc=0.2384 f1=0.307 recall=0.601 @ threshold=0.128 (27.6s)
+2026-11-28 13:29:50 | INFO     | novacart.train | champion selected on pr_auc: logistic_regression
+2026-11-28 13:29:55 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:29:55 | INFO     | novacart.train | MLflow run logged: ebd7d53e85dc4209bf326cc6b134e490
+2026-11-28 13:29:56 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:29:56 | INFO     | novacart.train | MLflow run logged: 4bcb38273cf7426bb9dcaa02dc991135
+2026-11-28 13:29:57 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:29:57 | INFO     | novacart.train | MLflow run logged: a2bde0143c274cdb8928d22a11a44dac
+2026-11-28 13:29:57 | INFO     | novacart.train | champion artifact written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:30:05 | INFO     | novacart.registry | model card written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\model_card.md
+2026-11-28 13:30:05 | INFO     | novacart.versioning | manifest written: model_20261128_133005.json
+2026-11-28 13:30:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:05 | INFO     | novacart.pipeline | Pipeline complete
+2026-11-28 13:30:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:05 | INFO     | novacart.pipeline | champion: logistic_regression
+2026-11-28 13:30:05 | INFO     | novacart.pipeline | model:    C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:30:05 | INFO     | novacart.__main__ | stage 'all' finished in 67.2s
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | NovaCart pipeline | seed=42 | cutoff=2025-03-31
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | STAGE 1/5 - generate synthetic data
+2026-11-28 13:30:47 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:47 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:30:47 | INFO     | novacart.generate_data | Generating synthetic NovaCart data (seed=42)
+2026-11-28 13:30:47 | INFO     | novacart.generate_data | ==========================================================================
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | customers.csv        12180 rows x 14 cols
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | orders.csv           76560 rows x 14 cols
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | products.csv           120 rows x 7 cols
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | support_tickets.csv   6974 rows x 9 cols
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | web_sessions.json    15618 sessions
+2026-11-28 13:30:52 | INFO     | novacart.generate_data | Activated cohort: 10689 customers | churn rate 9.94%
+2026-11-28 13:30:53 | INFO     | novacart.versioning | manifest written: raw_20261128_133053.json
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | STAGE 2/5 - clean, transform and validate
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:53 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 13:30:53 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 13:30:53 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 13:30:53 | INFO     | novacart.acquire | loaded support_tickets.csv      6974 rows x 9 cols
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | raw validation: {'generated_at': '2026-11-28T13:30:53', 'rules': 61, 'passed': 45, 'failed_errors': 16, 'failed_warnings': 0, 'pass_rate_pct': 73.77, 'status': 'FAIL'}
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] normalise email                     354 rows  lower-cased; malformed -> NA
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] sentinel age -> NA                   81 rows  999 / negative / >100
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] impute age                          441 rows  city median, then global median
+2026-11-28 13:30:53 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] repair category                    1513 rows  looked up from products
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] repair gross_amount                 375 rows  recomputed 375 rows; 751 refunds flagged
+2026-11-28 13:30:53 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    151 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     34 rows  
+2026-11-28 13:30:53 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 34 rows  to [-1, 1]
+2026-11-28 13:30:53 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              418 rows  missing -> empty string
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | clean validation: {'generated_at': '2026-11-28T13:30:53', 'rules': 64, 'passed': 63, 'failed_errors': 0, 'failed_warnings': 1, 'pass_rate_pct': 98.44, 'status': 'PASS'}
+2026-11-28 13:30:53 | INFO     | novacart.versioning | manifest written: clean_20261128_133053.json
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | STAGE 3/5 - build SQL warehouse
+2026-11-28 13:30:53 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:54 | INFO     | novacart.warehouse | warehouse: customers         12000 rows
+2026-11-28 13:30:54 | INFO     | novacart.warehouse | warehouse: orders            75423 rows
+2026-11-28 13:30:54 | INFO     | novacart.warehouse | warehouse: products            120 rows
+2026-11-28 13:30:55 | INFO     | novacart.warehouse | warehouse: support_tickets    6974 rows
+2026-11-28 13:30:55 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:30:55 | INFO     | novacart.warehouse | customer_base built: 12000 customers
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | customer_base: 12000 customers x 27 columns
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | STAGE 4/5 - engineer features
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.build | Building the modelling dataset
+2026-11-28 13:30:55 | INFO     | novacart.build | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 13:30:55 | INFO     | novacart.build | cohort filter: 10687 -> 10687 customers (activated, tenure >= 180 days)
+2026-11-28 13:30:55 | INFO     | novacart.build | modelling dataset: 10687 rows x 68 columns | churn rate 10.41%
+2026-11-28 13:30:55 | INFO     | novacart.build | wrote modeling_dataset.parquet, feature_dictionary.csv, label_summary.json
+2026-11-28 13:30:55 | INFO     | novacart.versioning | manifest written: features_20261128_133055.json
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | STAGE 5/5 - train, evaluate and track
+2026-11-28 13:30:55 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.train | Training 3 model(s) | SMOTE=True
+2026-11-28 13:30:55 | INFO     | novacart.train | ==========================================================================
+2026-11-28 13:30:55 | INFO     | novacart.train | loaded modelling dataset: 10687 rows x 68 columns
+2026-11-28 13:30:55 | INFO     | novacart.train | train=8549 (10.41% churn)  test=2138 (10.43% churn)
+2026-11-28 13:30:55 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:30:55 | INFO     | novacart.train | training logistic_regression
+2026-11-28 13:30:56 | INFO     | novacart.train |   fold 1/5  auc=0.8847  pr_auc=0.5884  f1=0.481
+2026-11-28 13:30:57 | INFO     | novacart.train |   fold 2/5  auc=0.8904  pr_auc=0.5910  f1=0.498
+2026-11-28 13:30:58 | INFO     | novacart.train |   fold 3/5  auc=0.8827  pr_auc=0.5917  f1=0.485
+2026-11-28 13:30:58 | INFO     | novacart.train |   fold 4/5  auc=0.8863  pr_auc=0.6006  f1=0.482
+2026-11-28 13:30:59 | INFO     | novacart.train |   fold 5/5  auc=0.8705  pr_auc=0.5343  f1=0.479
+2026-11-28 13:31:01 | INFO     | novacart.train | logistic_regression: test roc_auc=0.8964 pr_auc=0.6330 f1=0.602 recall=0.655 @ threshold=0.759 (4.7s)
+2026-11-28 13:31:01 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:31:01 | INFO     | novacart.train | training random_forest
+2026-11-28 13:31:02 | INFO     | novacart.train |   fold 1/5  auc=0.8587  pr_auc=0.4346  f1=0.460
+2026-11-28 13:31:03 | INFO     | novacart.train |   fold 2/5  auc=0.8526  pr_auc=0.4452  f1=0.474
+2026-11-28 13:31:04 | INFO     | novacart.train |   fold 3/5  auc=0.8632  pr_auc=0.4754  f1=0.489
+2026-11-28 13:31:05 | INFO     | novacart.train |   fold 4/5  auc=0.8616  pr_auc=0.4707  f1=0.490
+2026-11-28 13:31:06 | INFO     | novacart.train |   fold 5/5  auc=0.8621  pr_auc=0.4480  f1=0.463
+2026-11-28 13:31:08 | INFO     | novacart.train | random_forest: test roc_auc=0.8630 pr_auc=0.4752 f1=0.496 recall=0.587 @ threshold=0.455 (7.0s)
+2026-11-28 13:31:08 | INFO     | novacart.train | ----------------------------------------------------------------------
+2026-11-28 13:31:08 | INFO     | novacart.train | training hist_gradient_boosting
+2026-11-28 13:31:14 | INFO     | novacart.train |   fold 1/5  auc=0.9020  pr_auc=0.6195  f1=0.496
+2026-11-28 13:31:20 | INFO     | novacart.train |   fold 2/5  auc=0.8869  pr_auc=0.5491  f1=0.472
+2026-11-28 13:31:26 | INFO     | novacart.train |   fold 3/5  auc=0.8891  pr_auc=0.5699  f1=0.490
+2026-11-28 13:31:33 | INFO     | novacart.train |   fold 4/5  auc=0.8900  pr_auc=0.6312  f1=0.548
+2026-11-28 13:31:40 | INFO     | novacart.train |   fold 5/5  auc=0.8922  pr_auc=0.5929  f1=0.517
+2026-11-28 13:31:46 | INFO     | novacart.train | hist_gradient_boosting: test roc_auc=0.9121 pr_auc=0.6577 f1=0.585 recall=0.641 @ threshold=0.266 (37.9s)
+2026-11-28 13:31:46 | INFO     | novacart.train | champion selected on pr_auc: hist_gradient_boosting
+2026-11-28 13:31:53 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:31:53 | INFO     | novacart.train | MLflow run logged: 74164e5585a34257a5dc3220b184050d
+2026-11-28 13:31:54 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:31:54 | INFO     | novacart.train | MLflow run logged: ac56962c29f34311a19fa68e86bc8e2f
+2026-11-28 13:31:55 | INFO     | novacart.train | model registered as NovaCartChurn
+2026-11-28 13:31:55 | INFO     | novacart.train | MLflow run logged: 5dd9e99768914292a3bf5f2ed1c45a54
+2026-11-28 13:31:55 | INFO     | novacart.train | champion artifact written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:32:05 | INFO     | novacart.registry | model card written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\model_card.md
+2026-11-28 13:32:05 | INFO     | novacart.versioning | manifest written: model_20261128_133205.json
+2026-11-28 13:32:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:32:05 | INFO     | novacart.pipeline | Pipeline complete
+2026-11-28 13:32:05 | INFO     | novacart.pipeline | ==========================================================================
+2026-11-28 13:32:05 | INFO     | novacart.pipeline | champion: hist_gradient_boosting
+2026-11-28 13:32:05 | INFO     | novacart.pipeline | model:    C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\models\churn_pipeline.joblib
+2026-11-28 13:32:05 | INFO     | novacart.__main__ | stage 'all' finished in 78.2s
+2026-11-28 13:32:28 | INFO     | novacart.train | loaded modelling dataset: 10687 rows x 68 columns
+2026-11-28 14:03:43 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 14:03:43 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 14:03:43 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 14:03:43 | INFO     | novacart.acquire | loaded support_tickets.csv      6974 rows x 9 cols
+2026-11-28 14:03:44 | INFO     | novacart.acquire | loaded web_sessions.json from disk (8.6 MB)
+2026-11-28 14:03:44 | INFO     | novacart.acquire | flattened sessions -> 15618 rows, 117396 event rows
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated customers        14/21 rules passed
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated orders           18/25 rules passed
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated support_tickets  13/15 rules passed
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] drop exact duplicates               180 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] deduplicate on customer_id            0 rows  kept most complete row
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] normalise email                     354 rows  lower-cased; malformed -> NA
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] sentinel age -> NA                   81 rows  999 / negative / >100
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] impute age                          441 rows  city median, then global median
+2026-11-28 14:03:45 | INFO     | novacart.clean | [customers] clean customers                     180 rows  rows removed in total
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] drop exact duplicates               758 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] drop unparseable timestamps         379 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] repair category                    1513 rows  looked up from products
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] clip quantity                       151 rows  <=0 -> 1
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] repair gross_amount                 375 rows  recomputed 375 rows; 751 refunds flagged
+2026-11-28 14:03:45 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median    151 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              0 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median     34 rows  
+2026-11-28 14:03:45 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                 34 rows  to [-1, 1]
+2026-11-28 14:03:45 | INFO     | novacart.clean | [support_tickets] normalise ticket notes              418 rows  missing -> empty string
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated customers        21/21 rules passed
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated orders           24/25 rules passed
+2026-11-28 14:03:45 | INFO     | novacart.validate | validated support_tickets  15/15 rules passed
+2026-11-28 14:03:59 | INFO     | novacart.acquire | SQL query returned 12000 rows x 27 cols
+2026-11-28 14:04:07 | INFO     | novacart.train | loaded modelling dataset: 10687 rows x 68 columns
+2026-11-28 14:04:07 | WARNING  | novacart.explain | SHAP skipped: estimator is not tree-based
+2026-11-28 14:04:18 | INFO     | novacart.scale_demo | pandas: 0.09s | dask (4 partitions): 0.12s
+2026-11-28 14:04:19 | INFO     | novacart.dashboard_export | static dashboard written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\dashboard_static.html (4800.3 KB)
+2026-11-28 14:04:35 | INFO     | novacart.acquire | loaded customers.csv           12180 rows x 14 cols
+2026-11-28 14:04:35 | INFO     | novacart.acquire | loaded orders.csv              76560 rows x 14 cols
+2026-11-28 14:04:35 | INFO     | novacart.acquire | loaded products.csv              120 rows x 7 cols
+2026-11-28 14:04:35 | INFO     | novacart.acquire | loaded support_tickets.csv      6974 rows x 9 cols
+2026-11-28 14:04:36 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\eda_profile.html
+2026-11-28 14:04:40 | INFO     | novacart.__main__ | static dashboard written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\dashboard_static.html (4800.3 KB)
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 14:06:03 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 14:06:03 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:03 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:03 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:04 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-9\test_automated_profile_writes_0\profile.html
+2026-11-28 14:06:04 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:04 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:04 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:04 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:04 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:04 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 14:06:16 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 14:06:16 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:16 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-10\test_automated_profile_writes_0\profile.html
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:16 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:17 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 14:06:29 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 14:06:29 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:29 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:29 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:30 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-11\test_automated_profile_writes_0\profile.html
+2026-11-28 14:06:30 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:30 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:30 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:30 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:30 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:30 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] drop exact duplicates                 0 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] deduplicate on customer_id            1 rows  kept most complete row
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] parse signup_date                     0 rows  ISO / dd-mm-yyyy / dd Mon yyyy
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] normalise email                       1 rows  lower-cased; malformed -> NA
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] sentinel age -> NA                    2 rows  999 / negative / >100
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] impute age                            2 rows  city median, then global median
+2026-11-28 14:06:44 | INFO     | novacart.clean | [customers] clean customers                       1 rows  rows removed in total
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] drop exact duplicates                 1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] deduplicate on order_id               0 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] drop unparseable timestamps           1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] repair category                       1 rows  looked up from products
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] clip quantity                         1 rows  <=0 -> 1
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] repair gross_amount                   1 rows  recomputed 1 rows; 1 refunds flagged
+2026-11-28 14:06:44 | INFO     | novacart.clean | [orders] sentinel shipping_days -> median      0 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:44 | INFO     | novacart.eda | automated EDA profile written to C:\Users\ayush\AppData\Local\Temp\pytest-of-ayush\pytest-12\test_automated_profile_writes_0\profile.html
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] deduplicate on ticket_id              1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] drop unparseable created_at           0 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] sentinel resolution_hours -> median      1 rows  
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] clip sentiment_score                  1 rows  to [-1, 1]
+2026-11-28 14:06:44 | INFO     | novacart.clean | [support_tickets] normalise ticket notes                1 rows  missing -> empty string
+2026-11-28 14:06:45 | INFO     | novacart.validate | validated demo             5/5 rules passed
+2026-11-28 14:10:28 | INFO     | novacart.__main__ | static dashboard written to C:\Users\ayush\OneDrive\Documents\Default Project\novacart-churn-intelligence\reports\dashboard_static.html (4800.2 KB)

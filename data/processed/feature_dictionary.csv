@@ -1,0 +1,53 @@
+feature,group,description
+recency_days,numeric,Days since the customer's last order (as of cutoff).
+tenure_days,numeric,Days between signup and the cutoff.
+orders_total,numeric,Lifetime order count.
+orders_per_month,numeric,Order frequency normalised by tenure.
+avg_days_between_orders,numeric,Mean spacing between consecutive orders.
+return_rate,numeric,Share of orders returned.
+orders_30d,numeric,Orders in the last 30 days.
+orders_60d,numeric,Orders in the last 60 days.
+orders_90d,numeric,Orders in the last 90 days.
+orders_180d,numeric,Orders in the last 180 days.
+orders_prev_90d,numeric,Orders in the 90 days before the last 90.
+order_trend,numeric,(orders_90d - orders_prev_90d) / (orders_prev_90d + 1).
+revenue_prev_90d,numeric,Revenue in the previous 90-day window.
+revenue_trend,numeric,Relative change in 90-day revenue vs the prior window.
+orders_90d_share,numeric,Share of lifetime orders placed in the last 90 days.
+revenue_90d_share,numeric,Share of lifetime revenue earned in the last 90 days.
+categories_bought,numeric,Distinct product categories purchased.
+unique_categories,numeric,Distinct categories in the retained window.
+avg_items,numeric,Mean items per order.
+avg_discount_pct,numeric,Average discount applied.
+avg_shipping_days,numeric,Average delivery time.
+weekend_order_share,numeric,Share of orders placed at the weekend.
+max_order_gap_days,numeric,Longest gap between two orders.
+median_order_gap_days,numeric,Median gap between orders.
+tickets_total,numeric,Support tickets raised.
+tickets_per_year,numeric,Support tickets normalised by tenure.
+avg_sentiment,numeric,Mean ticket sentiment (-1 to 1).
+avg_resolution_hours,numeric,Mean ticket resolution time.
+days_since_last_ticket,numeric,Days since the most recent ticket (999 = never).
+age,numeric,Customer age.
+rfm_score,numeric,Sum of R + F + M quintile scores (3-15).
+signup_month_sin,numeric,Cyclical encoding of signup month (sine).
+signup_month_cos,numeric,Cyclical encoding of signup month (cosine).
+signup_dayofweek,numeric,Day of week of signup (0=Monday).
+revenue_total,skewed,Lifetime net revenue (log-transformed in the pipeline).
+revenue_per_month,skewed,Revenue normalised by tenure (log-transformed).
+avg_order_value,skewed,Mean order value (log-transformed).
+revenue_30d,skewed,Revenue in the last 30 days (log-transformed).
+revenue_90d,skewed,Revenue in the last 90 days (log-transformed).
+revenue_180d,skewed,Revenue in the last 180 days (log-transformed).
+marketing_opt_in,binary,Whether the customer opted into marketing.
+signup_is_weekend,binary,Signup on a Saturday/Sunday.
+bought_last_30d,binary,At least one order in the last 30 days.
+city,categorical,Customer city.
+region,categorical,Customer region.
+acquisition_channel,categorical,Marketing channel that acquired the customer.
+loyalty_tier,categorical,Loyalty programme tier.
+email_domain,categorical,E-mail provider (a weak proxy for customer type).
+rfm_segment,categorical,Rule-based RFM segment label.
+signup_month,categorical,Calendar month of signup.
+signup_quarter,categorical,Calendar quarter of signup.
+ticket_text,text,"Concatenated support-ticket notes (TF-IDF, 1-2 grams)."
