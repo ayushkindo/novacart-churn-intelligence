@@ -1,0 +1,128 @@
+# ---------------------------------------------------------------------------
+# Data-quality contract for the cleaned NovaCart tables.
+# Used by src/novacart/validate.py and by notebooks/01.
+# ---------------------------------------------------------------------------
+tables:
+  customers:
+    key: customer_id
+    columns:
+      customer_id:
+        dtype: string
+        required: true
+        unique: true
+      email:
+        dtype: string
+        pattern: '^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$'
+      signup_date:
+        dtype: datetime
+        required: true
+      age:
+        dtype: numeric
+        min: 13
+        max: 100
+      city:
+        dtype: string
+        required: true
+      region:
+        dtype: string
+        allowed: [North, South, East, West, Central]
+      acquisition_channel:
+        dtype: string
+        allowed: [Organic Search, Paid Search, Social, Email, Referral, Affiliate, Unknown]
+      loyalty_tier:
+        dtype: string
+        allowed: [Bronze, Silver, Gold, Platinum, Unknown]
+      marketing_opt_in:
+        dtype: boolean
+        required: true
+    rules:
+      - name: signup_before_cutoff
+        expr: "signup_date <= @cutoff"
+        description: "Signup must precede the observation cutoff."
+      - name: signup_after_launch
+        expr: "signup_date >= @launch"
+        description: "Signup cannot precede the store launch date."
+
+  orders:
+    key: order_id
+    columns:
+      order_id:
+        dtype: string
+        required: true
+        unique: true
+      customer_id:
+        dtype: string
+        required: true
+      order_ts:
+        dtype: datetime
+        required: true
+      quantity:
+        dtype: numeric
+        min: 1
+        max: 20
+      unit_price:
+        dtype: numeric
+        min: 0
+      gross_amount:
+        dtype: numeric
+        min: 0
+        max: 50000
+      discount_pct:
+        dtype: numeric
+        min: 0
+        max: 90
+      shipping_days:
+        dtype: numeric
+        min: 0
+        max: 60
+      returned:
+        dtype: numeric
+        min: 0
+        max: 1
+      category:
+        dtype: string
+        required: true
+        allowed: [Tents, Sleeping Bags, Backpacks, Footwear, Apparel, Cooking, Navigation, Unknown]
+      delivery_status:
+        dtype: string
+        allowed: [Delivered, Returned, Cancelled, In Transit]
+    rules:
+      - name: amount_matches_price
+        expr: "is_refund == 1 or gross_amount <= unit_price * quantity * 1.6"
+        description: "Sale amount cannot exceed list price x quantity by more than 60%."
+        severity: warning
+
+  support_tickets:
+    key: ticket_id
+    columns:
+      ticket_id:
+        dtype: string
+        required: true
+        unique: true
+      customer_id:
+        dtype: string
+        required: true
+      created_at:
+        dtype: datetime
+        required: true
+      resolution_hours:
+        dtype: numeric
+        min: 0
+        max: 500
+      sentiment_score:
+        dtype: numeric
+        min: -1
+        max: 1
+      priority:
+        dtype: string
+        allowed: [Low, Medium, High]
+      issue_type:
+        dtype: string
+        allowed:
+          - Delivery Delay
+          - Damaged Item
+          - Refund Pending
+          - Wrong Item
+          - Product Quality
+          - Website Issue
+          - Billing
