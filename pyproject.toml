@@ -51,3 +51,8 @@ packages = ["src/novacart"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 addopts = "-q"
+
+[dependency-groups]
+dev = [
+    "reportlab>=5.1.2",
+]

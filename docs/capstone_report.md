@@ -489,3 +489,4 @@ Expected full runtime is roughly four minutes on a laptop, dominated by notebook
 | `reports/dashboard_static.html` | offline dashboard |
 | `docs/screenshots/` | visual evidence used in this report |
 | `docs/NovaCart_Capstone_Report.docx` | this document, generated from Markdown |
+| `docs/NovaCart_Capstone_Report.pdf` | PDF version of this document |

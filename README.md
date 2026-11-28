@@ -114,10 +114,12 @@ Runs contain CV/hold-out metrics, parameters, plots and the registered model `No
 
 ```powershell
 uv run python docs/build_docx.py
+uv run python docs/build_pdf.py
 ```
 
-Renders `docs/capstone_report.md` into `docs/NovaCart_Capstone_Report.docx` (cover page, tables,
-figures, code blocks and page numbers) without pandoc.
+Renders `docs/capstone_report.md` into `docs/NovaCart_Capstone_Report.docx` and
+`docs/NovaCart_Capstone_Report.pdf` (cover page, tables, figures, code blocks and page numbers)
+without pandoc or Word.
 
 ---
 
