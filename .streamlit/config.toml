@@ -1,0 +1,15 @@
+# Streamlit configuration - pinned so the dashboard looks the same everywhere.
+[theme]
+base = "light"
+primaryColor = "#0070c0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6fa"
+textColor = "#1b2430"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

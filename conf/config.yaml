@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------------------
+# NovaCart project configuration.
+# Every path is resolved relative to the repository root.
+# ---------------------------------------------------------------------------
+project:
+  name: "NovaCart"
+  seed: 42
+  # Observation cutoff: features use data strictly up to this date.
+  cutoff_date: "2025-03-31"
+  # The label is measured over the 90 days *after* the cutoff.
+  label_window_days: 90
+  # Customers need at least this much history to enter the modelling cohort.
+  min_tenure_days: 180
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  manifests: data/manifests
+  reports: reports
+  figures: reports/figures
+  models: models
+  warehouse: data/interim/novacart.db
+
+api:
+  host: "127.0.0.1"
+  port: 8077
+  sessions_endpoint: "/api/v1/sessions"
+  # If the mock API is unreachable the loader falls back to the local JSON dump
+  # so the pipeline stays reproducible offline.
+  allow_fallback: true
+
+modeling:
+  target: "churned"
+  test_size: 0.2
+  cv_folds: 5
+  random_state: 42
+  smote: true
+  # Columns that must NEVER reach the feature matrix. Documented in the
+  # leakage audit (notebook 02 + reports/model_card.md).
+  id_columns:
+    - customer_id
+    - first_name
+    - last_name
+    - email
+  leakage_columns:
+    - last_contact_outcome
+    - account_status
+    - cancellation_reason
+  # Primary metric used to pick the champion model.
+  primary_metric: "pr_auc"
+
+validation:
+  # A validation rule set with this many *errors* aborts the pipeline.
+  fail_on_error: true
+  max_error_rate: 0.02
+
+dashboard:
+  port: 8501
