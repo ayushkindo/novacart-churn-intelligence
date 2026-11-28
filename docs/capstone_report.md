@@ -241,7 +241,7 @@ dashboard.
 | Order behaviour | `avg_discount_pct`, `avg_shipping_days`, `weekend_order_share`, `return_rate` |
 | Categorical | `city`, `region`, `acquisition_channel`, `loyalty_tier`, `email_domain` |
 
-`feature_dictionary.py` output (`data/processed/feature_dictionary.csv`) documents every input for
+The `feature_dictionary()` output (`data/processed/feature_dictionary.csv`) documents every input for
 the dashboard and model card. Notebook 03 also demonstrates the cost of a cutoff error: computing
 90-day windows at `cutoff + 90 days` changes the recent-activity counts of a large share of
 customers — that difference is exactly the leak the pipeline avoids.
@@ -318,7 +318,7 @@ one. Channel and tier matter, but activity matters more.
 
 ## 4.6 Tracking, registry and deployment
 
-Three MLflow runs under experiment `novacart-churn` record parameters, CV metrics, hold-out
+MLflow runs under experiment `novacart-churn` — one per candidate in each training pass — record parameters, CV metrics, hold-out
 metrics, plots and the fitted pipeline. The champion is registered as `NovaCartChurn` and exported
 as `models/churn_pipeline.joblib` with a JSON metadata sidecar and a Markdown model card covering
 intended use, training data, metrics, limitations and leakage controls. Scoring is a single call to
