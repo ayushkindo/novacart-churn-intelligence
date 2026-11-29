@@ -233,7 +233,6 @@ def convert(source: Path = SOURCE, target: Path = TARGET) -> Path:
         "Student": "Ayush Kindo",
         "Project": "NovaCart churn intelligence",
         "Repository": "github.com/ayushkindo/novacart-churn-intelligence",
-        "Data": "100% synthetic (seed 42)",
         "Date": "November 2026",
     }
 

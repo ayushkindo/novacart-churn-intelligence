@@ -120,7 +120,6 @@ def _cover(story: list) -> None:
         "Student": "Ayush Kindo",
         "Project": "NovaCart churn intelligence",
         "Repository": "github.com/ayushkindo/novacart-churn-intelligence",
-        "Data": "100% synthetic (seed 42)",
         "Date": "November 2026",
     }
     for _ in range(3):
